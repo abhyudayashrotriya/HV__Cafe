@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BrownBrew Cafe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="preloader" id="preloader">
+    <div class="coffee-cup">
+      <div class="steam"></div>
+      <div class="cup"></div>
+    </div>
+  </div>
+
+  <div class="progress-bar" id="progressBar"></div>
+  <div class="custom-cursor" id="customCursor"></div>
+  <button class="scroll-top" id="scrollTopBtn" aria-label="Back to top">↑</button>
+
+  <header class="navbar" id="navbar">
+    <div class="brand">
+      <span class="brand-mark">B</span>
+      <div>
+        <p>BrownBrew</p>
+        <small>Cafe & Roastery</small>
+      </div>
+    </div>
+    <nav class="nav-links" id="navLinks">
+      <a href="#home" class="nav-item active">Home</a>
+      <a href="#about" class="nav-item">About</a>
+      <a href="#menu" class="nav-item">Menu</a>
+      <a href="#special" class="nav-item">Special Brews</a>
+      <a href="#gallery" class="nav-item">Gallery</a>
+      <a href="#testimonials" class="nav-item">Testimonials</a>
+      <a href="#reservation" class="nav-item">Reservation</a>
+      <a href="#contact" class="nav-item">Contact</a>
+    </nav>
+    <button class="hamburger" id="hamburger" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-overlay"></div>
+      <div class="hero-content container">
+        <div class="hero-copy">
+          <p class="eyebrow">Luxury coffee & artisan pastries</p>
+          <h1 class="hero-title">Experience the Art of Coffee</h1>
+          <p class="hero-subtitle" id="typewriter"></p>
+          <div class="hero-actions">
+            <a href="#menu" class="btn btn-primary">Explore Menu</a>
+            <a href="#reservation" class="btn btn-secondary">Reserve a Table</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="steam-cloud"></div>
+          <div class="hero-card">
+            <img src="https://images.unsplash.com/photo-1517685352821-92cf88aee5a5?auto=format&fit=crop&w=900&q=80" alt="Coffee cup" loading="lazy" />
+            <div class="hero-meta">
+              <span>Freshly brewed</span>
+              <strong>Signature Roast</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="particle-layer" id="particleLayer"></div>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="section-header">
+        <p class="section-label">About</p>
+        <h2>Welcome to BrownBrew Cafe</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-copy reveal">
+          <p class="lead">At BrownBrew Cafe, every cup tells a story. From ethically sourced beans to expertly crafted beverages, we blend passion, precision, and atmosphere to create an unforgettable coffee experience.</p>
+          <div class="stats-grid">
+            <div>
+              <span class="counter" data-target="50">0</span>
+              <p>Coffee Varieties</p>
+            </div>
+            <div>
+              <span class="counter" data-target="10000">0</span>
+              <p>Happy Customers</p>
+            </div>
+            <div>
+              <span class="counter" data-target="5">0</span>
+              <p>Star Experience</p>
+            </div>
+          </div>
+        </div>
+        <div class="about-collage reveal">
+          <div class="collage-card card-sm"></div>
+          <div class="collage-card card-lg"></div>
+          <div class="collage-card card-mid"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="menu section" id="menu">
+      <div class="section-header">
+        <p class="section-label">Menu</p>
+        <h2>Signature Selections</h2>
+      </div>
+      <div class="menu-grid">
+        <article class="menu-card tilt-card reveal" data-price="$4.50">
+          <div class="menu-top"><img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=700&q=80" alt="Espresso" loading="lazy" /></div>
+          <h3>Espresso</h3>
+          <p>Dark, rich, and intense single shot perfection.</p>
+        </article>
+        <article class="menu-card tilt-card reveal" data-price="$5.80">
+          <div class="menu-top"><img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=700&q=80" alt="Cappuccino" loading="lazy" /></div>
+          <h3>Cappuccino</h3>
+          <p>Creamy foam, velvety espresso, and warm spice notes.</p>
+        </article>
+        <article class="menu-card tilt-card reveal" data-price="$6.20">
+          <div class="menu-top"><img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=700&q=80" alt="Latte" loading="lazy" /></div>
+          <h3>Latte</h3>
+          <p>Soft milk texture with delicate espresso balance.</p>
+        </article>
+        <article class="menu-card tilt-card reveal" data-price="$6.90">
+          <div class="menu-top"><img src="https://images.unsplash.com/photo-1521305916504-4a1121188589?auto=format&fit=crop&w=700&q=80" alt="Mocha" loading="lazy" /></div>
+          <h3>Mocha</h3>
+          <p>Chocolate-infused espresso topped with cocoa dust.</p>
+        </article>
+        <article class="menu-card tilt-card reveal" data-price="$5.20">
+          <div class="menu-top"><img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=700&q=80" alt="Cold Brew" loading="lazy" /></div>
+          <h3>Cold Brew</h3>
+          <p>Smooth, chilled, and perfectly brewed for summer.</p>
+        </article>
+        <article class="menu-card tilt-card reveal" data-price="$3.90">
+          <div class="menu-top"><img src="https://images.unsplash.com/photo-1512058564366-c9e9f87b26b3?auto=format&fit=crop&w=700&q=80" alt="Croissant" loading="lazy" /></div>
+          <h3>Croissants</h3>
+          <p>Flaky, buttery pastries baked fresh daily.</p>
+        </article>
+        <article class="menu-card tilt-card reveal" data-price="$7.20">
+          <div class="menu-top"><img src="https://images.unsplash.com/photo-1512058564366-c9e9f87b26b3?auto=format&fit=crop&w=700&q=80" alt="Cheesecake" loading="lazy" /></div>
+          <h3>Cheesecake</h3>
+          <p>Decadent slices with caramel and espresso swirl.</p>
+        </article>
+        <article class="menu-card tilt-card reveal" data-price="$4.90">
+          <div class="menu-top"><img src="https://images.unsplash.com/photo-1505253211988-85133d69f0e6?auto=format&fit=crop&w=700&q=80" alt="Brownies" loading="lazy" /></div>
+          <h3>Brownies</h3>
+          <p>Rich chocolate squares with a crisp, crackled top.</p>
+        </article>
+        <article class="menu-card tilt-card reveal" data-price="$3.50">
+          <div class="menu-top"><img src="https://images.unsplash.com/photo-1607623814075-e51df1bdc82f?auto=format&fit=crop&w=700&q=80" alt="Blueberry Muffin" loading="lazy" /></div>
+          <h3>Blueberry Muffin</h3>
+          <p>Fresh, fluffy muffin bursting with juicy blueberries.</p>
+        </article>
+        <article class="menu-card tilt-card reveal" data-price="$5.50">
+          <div class="menu-top"><img src="https://images.unsplash.com/photo-1541519227354-08fa5d50c44d?auto=format&fit=crop&w=700&q=80" alt="Ham & Cheese Croissant" loading="lazy" /></div>
+          <h3>Ham & Cheese Croissant</h3>
+          <p>Savory delight with premium ham and melted cheddar.</p>
+        </article>
+        <article class="menu-card tilt-card reveal" data-price="$4.50">
+          <div class="menu-top"><img src="https://images.unsplash.com/photo-1599599810694-cb1d85b4ee18?auto=format&fit=crop&w=700&q=80" alt="Bagel with Cream Cheese" loading="lazy" /></div>
+          <h3>Bagel with Cream Cheese</h3>
+          <p>Perfectly toasted bagel topped with fresh cream cheese.</p>
+        </article>
+        <article class="menu-card tilt-card reveal" data-price="$5.00">
+          <div class="menu-top"><img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=700&q=80" alt="Granola Parfait" loading="lazy" /></div>
+          <h3>Granola Parfait</h3>
+          <p>Layers of yogurt, honey, and crunchy granola.</p>
+        </article>
+        <article class="menu-card tilt-card reveal premium" data-price="$9.50">
+          <div class="menu-top"><img src="https://images.unsplash.com/photo-1608270861620-7500fc00cad6?auto=format&fit=crop&w=700&q=80" alt="Gold-Dusted Latte" loading="lazy" /></div>
+          <h3>Gold-Dusted Latte ✨</h3>
+          <p>Luxurious latte with edible gold leaf and vanilla infusion.</p>
+        </article>
+        <article class="menu-card tilt-card reveal premium" data-price="$8.90">
+          <div class="menu-top"><img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=700&q=80" alt="Premium Tiramisu Cake" loading="lazy" /></div>
+          <h3>Premium Tiramisu Cake</h3>
+          <p>Italian masterpiece with mascarpone cream and espresso.</p>
+        </article>
+        <article class="menu-card tilt-card reveal premium" data-price="$7.50">
+          <div class="menu-top"><img src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?auto=format&fit=crop&w=700&q=80" alt="Single-Origin Ethiopian Brew" loading="lazy" /></div>
+          <h3>Single-Origin Ethiopian</h3>
+          <p>Rare, award-winning beans with floral and fruity notes.</p>
+        </article>
+        <article class="menu-card tilt-card reveal premium" data-price="$8.50">
+          <div class="menu-top"><img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=700&q=80" alt="Chocolate & Hazelnut Torte" loading="lazy" /></div>
+          <h3>Chocolate & Hazelnut Torte</h3>
+          <p>Artisan torte with dark chocolate ganache and caramelized hazelnuts.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="special section" id="special">
+      <div class="section-header">
+        <p class="section-label">Special Brews</p>
+        <h2>Extraordinary Flavor Journeys</h2>
+      </div>
+      <div class="special-grid">
+        <div class="special-card reveal">
+          <span>Hazelnut Dream Latte</span>
+          <p>Nutty aroma with creamy foam and a hint of vanilla.</p>
+        </div>
+        <div class="special-card reveal">
+          <span>Caramel Velvet Macchiato</span>
+          <p>Sweeter caramel layers wrapped in espresso warmth.</p>
+        </div>
+        <div class="special-card reveal">
+          <span>Midnight Cold Brew</span>
+          <p>Bold, chilled, and luxuriously smooth for late nights.</p>
+        </div>
+        <div class="special-card reveal">
+          <span>Cinnamon Cloud Cappuccino</span>
+          <p>Soft cinnamon foam floating atop rich espresso.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery section" id="gallery">
+      <div class="section-header">
+        <p class="section-label">Gallery</p>
+        <h2>Moments Crafted in Every Cup</h2>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item reveal" data-src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80"><img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=400&q=80" alt="Latte art" loading="lazy" /></div>
+        <div class="gallery-item reveal" data-src="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=900&q=80"><img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=400&q=80" alt="Coffee beans" loading="lazy" /></div>
+        <div class="gallery-item reveal" data-src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80"><img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=400&q=80" alt="Cozy interior" loading="lazy" /></div>
+        <div class="gallery-item reveal" data-src="https://images.unsplash.com/photo-1521305916504-4a1121188589?auto=format&fit=crop&w=900&q=80"><img src="https://images.unsplash.com/photo-1521305916504-4a1121188589?auto=format&fit=crop&w=400&q=80" alt="Desserts" loading="lazy" /></div>
+      </div>
+      <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" id="lightboxClose" aria-label="Close gallery" >×</button>
+        <img src="" alt="Expanded gallery image" id="lightboxImg" />
+      </div>
+    </section>
+
+    <section class="testimonials section" id="testimonials">
+      <div class="section-header">
+        <p class="section-label">Testimonials</p>
+        <h2>What Our Guests Say</h2>
+      </div>
+      <div class="testimonial-slider" id="testimonialSlider">
+        <article class="testimonial-card reveal active">
+          <p>“The finest coffee experience in town. Every detail feels thoughtfully crafted.”</p>
+          <h3>Olivia M.</h3>
+          <span>Designer</span>
+        </article>
+        <article class="testimonial-card reveal">
+          <p>“A cozy atmosphere, beautiful drinks, and service that makes every visit special.”</p>
+          <h3>Marcus T.</h3>
+          <span>Entrepreneur</span>
+        </article>
+        <article class="testimonial-card reveal">
+          <p>“BrownBrew is my go-to for premium coffee and delightful pastries.”</p>
+          <h3>Sophia R.</h3>
+          <span>Food Blogger</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="reservation section" id="reservation">
+      <div class="section-header">
+        <p class="section-label">Reservation</p>
+        <h2>Book Your Table</h2>
+      </div>
+      <form class="reservation-form reveal" id="reservationForm">
+        <div class="form-group">
+          <input type="text" id="name" required />
+          <label for="name">Name</label>
+        </div>
+        <div class="form-group">
+          <input type="email" id="email" required />
+          <label for="email">Email</label>
+        </div>
+        <div class="form-group">
+          <input type="date" id="date" required />
+          <label for="date">Date</label>
+        </div>
+        <div class="form-group">
+          <input type="time" id="time" required />
+          <label for="time">Time</label>
+        </div>
+        <div class="form-group">
+          <input type="number" id="guests" min="1" max="12" value="2" required />
+          <label for="guests">Guests</label>
+        </div>
+        <button type="submit" class="btn btn-primary">Confirm Booking</button>
+        <p class="form-message" id="formMessage"></p>
+      </form>
+    </section>
+
+    <section class="contact section" id="contact">
+      <div class="section-header">
+        <p class="section-label">Contact</p>
+        <h2>Find Us</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-card reveal">
+          <h3>Address</h3>
+          <p>123 Artisan Avenue, Brew City, CA 90210</p>
+        </div>
+        <div class="contact-card reveal">
+          <h3>Phone</h3>
+          <p>+1 (310) 555-0198</p>
+        </div>
+        <div class="contact-card reveal">
+          <h3>Email</h3>
+          <p>hello@brownbrewcafe.com</p>
+        </div>
+        <div class="contact-card reveal">
+          <h3>Opening Hours</h3>
+          <p>Mon - Fri: 7am - 9pm<br />Sat - Sun: 8am - 10pm</p>
+        </div>
+      </div>
+      <div class="map-card reveal">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.086497804765!2d-122.42067968439705!3d37.77639797975833!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8085809c6a6d39d5%3A0x6a1f4e7e1f2dfd5c!2sCoffee!5e0!3m2!1sen!2sus!4v1726070548000!5m2!1sen!2sus" loading="lazy" referrerpolicy="no-referrer-when-downgrade" aria-label="Google map location"></iframe>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-grid">
+      <div>
+        <h3>BrownBrew Cafe</h3>
+        <p>Luxury brews, artisan desserts, and a cozy escape for coffee lovers.</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://www.instagram.com?utm_source=chatgpt.com" target="_blank" rel="noreferrer">Instagram</a>
+        <a href="https://www.facebook.com?utm_source=chatgpt.com" target="_blank" rel="noreferrer">Facebook</a>
+        <a href="https://x.com?utm_source=chatgpt.com" target="_blank" rel="noreferrer">X</a>
+      </div>
+      <form class="newsletter-form" id="newsletterForm">
+        <label for="newsletter">Subscribe for news</label>
+        <div class="newsletter-field">
+          <input type="email" id="newsletter" placeholder="Email address" required />
+          <button type="submit" class="btn btn-secondary">Subscribe</button>
+        </div>
+        <p class="newsletter-message" id="newsletterMessage"></p>
+      </form>
+    </div>
+    <p class="copyright">© 2026 BrownBrew Cafe. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
